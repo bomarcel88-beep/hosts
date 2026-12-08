@@ -38,4 +38,6 @@ verifica_ip() {
 }
 
 verifica_ip "google.com" "8.8.8.8" "8.8.8.8"
+echo "Bogdan"
+
 
